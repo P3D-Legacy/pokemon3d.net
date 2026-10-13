@@ -58,6 +58,12 @@ class ImportFromTumblr extends Command
 
             $posts = $client->getBlogPosts($blogName);
 
+            if (! is_iterable($posts->posts ?? null)) {
+                $this->error('Tumblr returned an invalid posts response.');
+
+                return Command::FAILURE;
+            }
+
             foreach ($posts->posts as $post) {
                 $body = preg_replace("/\r|\n/", '', trim(strip_tags($post->body))); // Clean up the body
                 $postedBy = substr($body, -30); // Get the last 30 characters of the body

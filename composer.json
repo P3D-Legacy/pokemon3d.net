@@ -78,7 +78,7 @@
         "spatie/laravel-permission": "^6.12",
         "spatie/laravel-stats": "^2.4",
         "spatie/laravel-tags": "^4.10",
-        "symfony/http-client": "^7.2",
+        "symfony/http-client": "^8.2",
         "torann/geoip": "^3.0",
         "touhidurabir/laravel-multi-key-route-binding": "^1.0.1",
         "tumblr/tumblr": "^0.4.1",

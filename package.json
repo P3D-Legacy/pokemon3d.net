@@ -21,7 +21,7 @@
         "shadcn": "^4.23.1",
         "tailwindcss": "^4.3.3",
         "typescript": "^7.0.2",
-        "vite": "^8.3.4"
+        "vite": "^8.4.4"
     },
     "dependencies": {
         "@alpinejs/focus": "^3.14.9",
